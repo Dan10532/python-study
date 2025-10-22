@@ -1,0 +1,12 @@
+sentence='  Python Programming Is Amaizing and FUN!  '
+sentence=sentence.strip()
+print(sentence)
+sentence=sentence.lower()
+print(sentence)
+sentence=sentence.capitalize()
+print(sentence)
+print(sentence.count('is'))
+sentence= sentence.replace('fun', 'Powerful')
+print(sentence)
+print(sentence.startswith('Python'))
+print(sentence.endswith('!'))
